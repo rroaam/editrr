@@ -1,8 +1,38 @@
-# EDITRR
+<p align="center">
+  <a href="https://www.editrr.pics">
+    <img src="public/og.png" alt="EDITRR: film stocks, lenses, cameras and color grades for any photo" width="100%">
+  </a>
+</p>
 
-A free darkroom in your browser. Film stocks, lenses, cameras from every era, flash, color grades and textures. Your photo never leaves your device.
+<p align="center">
+  A free darkroom in your browser. Film stocks, lenses, cameras from every era, flash, color grades and textures.<br>
+  Your photo never leaves your device.
+</p>
 
-Live at [editrr.pics](https://www.editrr.pics).
+<p align="center">
+  <a href="https://www.editrr.pics"><strong>Open EDITRR</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#run-it-locally">Run it locally</a>
+  &nbsp;·&nbsp;
+  <a href="#deploy-your-own-copy">Deploy your own</a>
+</p>
+
+<p align="center">
+  <a href="https://www.editrr.pics">
+    <img src="docs/editor.jpg" alt="The EDITRR editor with the Cinema Light look on the sample photo" width="100%">
+  </a>
+</p>
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/blue-star.jpg" alt="The Blue Star look"></td>
+    <td width="50%"><img src="docs/pop-booth.jpg" alt="The Pop Booth look"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Blue Star</sub></td>
+    <td align="center"><sub>Pop Booth</sub></td>
+  </tr>
+</table>
 
 ## What it is
 
